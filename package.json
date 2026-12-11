@@ -7,7 +7,10 @@
   "devDependencies": {
     "@stryker-mutator/core": "^8.0.0",
     "@stryker-mutator/vitest-runner": "^8.0.0",
+    "@vitest/runner": "1.6.1",
     "@vitest/ui": "^1.6.1",
+    "allure": "3.34.1",
+    "allure-vitest": "3.16.0",
     "c8": "^8.0.1",
     "chai": "^4.3.10",
     "prettier": "^3.1.1",
@@ -21,6 +24,10 @@
   },
   "scripts": {
     "test": "vitest run",
+    "test:allure": "vitest run --config vitest.allure.config.mjs",
+    "allure:generate": "allure generate allure-results --output allure-report --clean",
+    "allure:open": "allure open allure-report",
+    "allure:serve": "allure serve allure-results --host 0.0.0.0",
     "test:report": "vitest run --reporter=html --outputFile=coverage/test-report/index.html",
     "autotest": "vitest watch",
     "coverage": "c8 npm run test",

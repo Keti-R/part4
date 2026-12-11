@@ -4,3 +4,5 @@
 /.stryker-tmp/
 /coverage/
 /node_modules/
+/allure-results/
+/allure-report/
